@@ -9,6 +9,8 @@
 // @grant        unsafeWindow
 // @run-at       document-body
 // @connect      localhost
+// @updateURL    https://raw.githubusercontent.com/anvu17/PTIT-Code-Helper-Lite.user.js/main/PTIT-Code-Helper-Lite.user.js
+// @downloadURL  https://raw.githubusercontent.com/anvu17/PTIT-Code-Helper-Lite.user.js/main/PTIT-Code-Helper-Lite.user.js
 // ==/UserScript==
 
 (function () {
